@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from app.routers import tasks
 from app.integrations.bitrix24 import bitrix24
 
-<span style="color: hsl(var(--primary)); font-weight: 500;">@asynccontextmanager</span>
+@asynccontextmanager
 async def lifespan(app: FastAPI):
     """
     Выполняется при старте и остановке приложения.
